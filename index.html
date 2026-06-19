@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Enrollment Form &middot; SCHOOL-DB</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="register-page">
+
+    <header class="ledger-head">
+      <div class="ledger-head__mark">SD</div>
+      <div class="ledger-head__text">
+        <h1>Student Enrollment Register</h1>
+        <p>STUDENT-TABLE &nbsp;&middot;&nbsp; SCHOOL-DB &nbsp;&middot;&nbsp; JsonPowerDB</p>
+      </div>
+      <div class="ledger-head__status" id="formStatus">NEW ENTRY</div>
+    </header>
+
+    <form id="enrollForm" autocomplete="off">
+
+      <div class="field">
+        <label for="rollNo">Roll No <span class="pk-tag">primary key</span></label>
+        <input type="text" id="rollNo" name="rollNo" placeholder="e.g. 101" inputmode="numeric">
+        <p class="hint" id="rollHint">Enter a roll number and press Tab or Enter to look it up.</p>
+      </div>
+
+      <div class="field">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g. Aarav Sharma" disabled>
+      </div>
+
+      <div class="field">
+        <label for="className">Class</label>
+        <input type="text" id="className" name="className" placeholder="e.g. FYJC-A" disabled>
+      </div>
+
+      <div class="field">
+        <label for="birthDate">Birth Date</label>
+        <input type="date" id="birthDate" name="birthDate" disabled>
+      </div>
+
+      <div class="field">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="2" placeholder="e.g. 12 Lake View Road, Pune" disabled></textarea>
+      </div>
+
+      <div class="field">
+        <label for="enrollmentDate">Enrollment Date</label>
+        <input type="date" id="enrollmentDate" name="enrollmentDate" disabled>
+      </div>
+
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+
+      <div class="controls">
+        <button type="button" id="btnSave" disabled>Save</button>
+        <button type="button" id="btnUpdate" disabled>Update</button>
+        <button type="button" id="btnReset" disabled>Reset</button>
+      </div>
+
+    </form>
+
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/jpdb.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
